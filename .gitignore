@@ -1,15 +1,16 @@
-# ملفات النظام
+cat << 'EOF' > .gitignore
+# System files
 desktop.ini
 Thumbs.db
 
-# مجلدات وإعدادات Visual Studio الخاصة بالمستخدم
+# Visual Studio user-specific files
 .vs/
 *.user
 *.suo
 *.userosscache
 *.sln.docstates
 
-# مجلدات وملفات البناء والتشغيل (Build results)
+# Build results
 x64/
 x86/
 Debug/
@@ -25,3 +26,4 @@ Release/
 *.recipe
 *.json
 *.command
+EOF
