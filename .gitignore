@@ -27,3 +27,8 @@ Release/
 *.json
 *.command
 EOF
+# Visual Studio project and solution files
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters

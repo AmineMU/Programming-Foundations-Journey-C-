@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="Problem #8 Digit Frequency/Problem #8 Digit Frequency.vcxproj" />
-</Solution>
