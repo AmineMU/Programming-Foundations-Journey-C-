@@ -46,6 +46,10 @@ Instead of rushing into frameworks, I am focusing on mastering the core principl
 
 ## 🗺️ Roadmap Progress
 
+<p align="center">
+  <img src="./Road-Map.jpg" alt="Programming Advices Roadmap" width="85%">
+</p>
+
 | # | Course Title | Key Focus | Status |
 | :---: | :--- | :--- | :---: |
 | **01** | Programming Foundations - Level 1 | CS Basics, Binary & Number Systems | ✅ Completed |
@@ -69,7 +73,7 @@ Instead of rushing into frameworks, I am focusing on mastering the core principl
 Each course folder in this repository is dedicated to a specific stage of the roadmap and includes:
 
 ```text
-├── 01 - Programming Foundations - Level 1/      # Notes & exercises
+├── 01 - Programming Foundations - Level 1/      # Notes & certificates
 ├── 02 - Algorithms & Problem Solving - Level 1/ # Flowcharts & logic design
 ├── 03 - C++ Level 1/                            # C++ fundamentals practice
 ├── 04 - Algorithms L1 (C++ Solutions)/          # Full C++ problem solutions
