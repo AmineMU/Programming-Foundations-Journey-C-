@@ -1,2 +1,27 @@
-.vs/
+# ملفات النظام
 desktop.ini
+Thumbs.db
+
+# مجلدات وإعدادات Visual Studio الخاصة بالمستخدم
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# مجلدات وملفات البناء والتشغيل (Build results)
+x64/
+x86/
+Debug/
+Release/
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.idb
+*.log
+*.tlog
+*.lastbuildstate
+*.recipe
+*.json
+*.command
