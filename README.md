@@ -8,7 +8,7 @@
 
 ---
 
-## 👋 About This Repository:
+## 👋 About This Repository
 
 Welcome to my personal learning log and code archive! This repository tracks my step-by-step progress in building a solid foundation in **Computer Science, Algorithmic Thinking, and C++ Programming**, following the structured curriculum of the [**Programming Advices Roadmap**](https://programmingadvices.com/p/roadmaps).
 
