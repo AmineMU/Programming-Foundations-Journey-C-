@@ -10,7 +10,7 @@
 
 ## 👋 About This Repository
 
-Welcome to my personal learning log and code archive! This repository tracks my step-by-step progress in building a solid foundation in **Computer Science, Algorithmic Thinking, and C++ Programming**, following the structured curriculum of the [**Programming Advices Roadmap**](https://programmingadvices.com/p/roadmaps).
+Welcome to my personal learning log and code archive! This repository tracks my step-by-step progress in building a solid foundation in **Computer Science, Algorithmic Thinking, and C++ Programming**, following the structured curriculum of the [**Programming Advices Roadmap**](https://programmingadvices.com/p/roadmaps) by Dr. Mohammed Abu-Hadhoud..
 
 Instead of rushing into frameworks, I am focusing on mastering the core principles—learning how to think like a programmer, break down complex problems, and write clean, structured code from scratch.
 
